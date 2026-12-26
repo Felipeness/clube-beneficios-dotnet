@@ -42,3 +42,5 @@ Detalhes do celular (IP da rede, firewall, `npx expo login` no iOS) estão no [f
 - [front/README.md](front/README.md): app Expo, stack, estrutura, decisões e roteiro de demonstração.
 
 O `.editorconfig` e o `.gitignore` da raiz valem para as duas pastas.
+
+O CI (`.github/workflows/ci.yml`) roda os testes do back e do front, em paralelo, em toda PR e em todo push na `main`.
