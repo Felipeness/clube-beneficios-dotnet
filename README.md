@@ -43,4 +43,6 @@ Detalhes do celular (IP da rede, firewall, `npx expo login` no iOS) estão no [f
 
 O `.editorconfig` e o `.gitignore` da raiz valem para as duas pastas.
 
+O `global.json` prende o back ao SDK do .NET 10, aqui e no CI.
+
 O CI (`.github/workflows/ci.yml`) roda os testes do back e do front, em paralelo, em toda PR e em todo push na `main`.
